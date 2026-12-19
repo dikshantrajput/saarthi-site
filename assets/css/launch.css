@@ -319,7 +319,8 @@ button:active,.button:active,.get:active,.vd-options label:active,.gallery-selec
   padding:clamp(26px,5vw,76px); background:#173c35; color:#fff9e9;
 }
 #live-remote .label {color:#b4d8c1}
-#live-remote h2 {font-size:clamp(44px,6vw,96px); line-height:.98}
+.remote-story-copy {container-type:inline-size}
+#live-remote h2 {font-size:clamp(26px,13cqi,64px); line-height:.98}
 #live-remote h2 em {font-family:Fraunces,Georgia,serif; font-weight:450; color:#d0e8a3}
 .remote-story-copy > p:not(.label) {max-width:36ch; margin-top:22px}
 .remote-story-copy small {display:block; max-width:44ch; margin-top:24px; color:#c2d4c8}
