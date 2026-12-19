@@ -335,3 +335,15 @@ button:active,.button:active,.get:active,.vd-options label:active,.gallery-selec
   object-fit:cover;
   object-position:right center;
 }
+.remote-story-phone {
+  display:flex; flex-direction:column; align-items:stretch; justify-content:space-between;
+  width:30%; padding:3% 2%; overflow:hidden; container-type:inline-size;
+  background:#151b19; color:#f9faf6;
+}
+.story-earpiece {align-self:center; width:36%; height:4px; border-radius:4px; background:#424a46}
+.remote-story-phone b {font-size:18cqi}
+.story-task {display:grid; gap:6px; overflow-wrap:anywhere}
+.story-task small {font-size:11cqi; color:#b4d8c1}
+.story-task strong {font-size:17cqi; line-height:1.12}
+.story-task span {font-size:11cqi; color:#d2d9d5}
+.story-stop {padding:.55em .1em; text-align:center; border-radius:.5em; background:#a82930; color:white; font-size:15cqi; font-weight:650}
