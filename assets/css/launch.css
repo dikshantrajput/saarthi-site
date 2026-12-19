@@ -328,3 +328,9 @@ button:active,.button:active,.get:active,.vd-options label:active,.gallery-selec
 .remote-story-mac {width:85%; top:12%; left:0; border:5px solid #14241e; border-radius:10px; transform:rotate(-3deg)}
 .remote-story-phone {height:93%; width:auto; bottom:0; right:2%; border:4px solid #14241e; border-radius:18px; transform:rotate(5deg)}
 @media(max-width:760px){#live-remote{grid-template-columns:1fr}.remote-story-scene{width:100%;max-width:480px;margin:auto}}
+/* Frame the desktop portion of the still beside the separate phone screenshot. */
+.remote-story-mac {
+  aspect-ratio:1;
+  object-fit:cover;
+  object-position:right center;
+}
